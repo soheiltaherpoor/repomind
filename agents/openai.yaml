@@ -1,0 +1,4 @@
+interface:
+  display_name: RepoMind
+  short_description: Map unfamiliar codebases and explain runtime flows
+  default_prompt: Use $repomind to explain an unfamiliar codebase through evidence-backed module maps, runtime flows and onboarding guidance. Respond in my language.
